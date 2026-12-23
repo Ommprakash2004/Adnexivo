@@ -1,0 +1,3 @@
+-- See /supabase/schema.sql for the complete, canonical AdNexivo OS Supabase setup script.
+-- Kept in sync so you can locate the SQL migration from either /supabase/schema.sql
+-- or /src/lib/supabase/schema.sql.
